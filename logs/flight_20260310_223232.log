@@ -1,0 +1,85 @@
+========================================================================
+  Spearhead UAV — Flight Simulation Log
+  Generated : 2026-03-10T22:32:32.079626
+========================================================================
+
+[SIMULATION PARAMETERS]
+  dt          = 0.001 s
+  tf          = 120.0 s
+  T_SPINUP    = 5.0 s
+  T_HOVER     = 30.0 s
+  T_TRANS     = 60.0 s
+  ref_alt     = -50.0 m (NED; 50.0 m AGL)
+  ref_fwd_vel = 20.0 m/s
+  W_HOVER     = 808.0
+
+[VEHICLE PARAMETERS]
+  M=20 kg  Ixx=8.734  Iyy=5.592  Izz=13.623 kg·m²
+  K  = [1.123e-6, 2.25e-6, 7.708e-7, 18.708e-7]
+  Ku = [44.2205×8.18, 44.2205×7.02, 20.0]
+  Mtau = [1/44.22, 1/44.22, 1/20]
+
+[PID GAINS]
+  AltitudeController      : Kp=0.15  Ki=0.005  Kd=0.08  lim=±50
+  VelocityCtrl (vert)     : Kp=35  Ki=6  Kd=8  lim=±15
+  VelocityCtrl (fwd)      : Kp=20  Ki=0.5  Kd=0  lim=±50
+  AttCtrl roll (hover)        : Kp=1.8  Ki=0.02  Kd=0.05  lim=±30
+  AttCtrl pitch (hover)       : Kp=1.8  Ki=0.02  Kd=0.05  lim=±30
+  AttCtrl yaw  (hover)        : Kp=1.2  Ki=0.02  Kd=0.04  lim=±25
+  AttCtrl roll (fwd)          : Kp=1.5  Ki=0.02  Kd=0.05  lim=±30
+  AttCtrl pitch (fwd)         : Kp=2.0  Ki=0.04  Kd=0.08  lim=±30
+  AttCtrl yaw  (fwd)          : Kp=1.5  Ki=0.02  Kd=0.04  lim=±25
+  RateCtrl roll  (hover)      : Kp=22  Ki=4  Kd=0.3  lim=±25
+  RateCtrl pitch (hover)      : Kp=18  Ki=3  Kd=0.3  lim=±15
+  RateCtrl yaw   (hover)      : Kp=40  Ki=3  Kd=0.8  lim=±14
+  RateCtrl roll  (fwd)        : Kp=2.2  Ki=0.4  Kd=0.04  lim=±37
+  RateCtrl pitch (fwd)        : Kp=2.0  Ki=0.4  Kd=0.04  lim=±37
+  RateCtrl yaw   (fwd)        : Kp=3.0  Ki=0.3  Kd=0.06  lim=±50
+
+[PHASE EVENTS]
+  t=  0.000s  ENTER SPINUP        alt=  -0.00 m  vx=  0.00 m/s  roll=  +0.0°  pitch=  +0.0°
+  t=  5.001s  ENTER HOVER         alt=  -0.00 m  vx=  0.00 m/s  roll=  -0.0°  pitch=  +0.0°
+  t= 30.001s  ENTER TRANSITION    alt=  37.55 m  vx=  0.07 m/s  roll=  +0.0°  pitch=  -0.0°
+  t= 60.001s  ENTER FWD_FLIGHT    alt=  51.08 m  vx=  6.08 m/s  roll=  +0.0°  pitch=  +0.5°
+
+[PHASE PERFORMANCE SUMMARY]
+
+  SPINUP
+    Altitude AGL : mean=   0.00 m  min=  -0.00 m  max=  -0.00 m
+    Fwd speed    : mean=  0.00 m/s  max=  0.00 m/s
+    Roll         : mean=  0.0°  peak=  0.0°
+    Pitch        : mean=  0.0°  peak=  0.0°
+
+  HOVER
+    Altitude AGL : mean=  18.31 m  min=  -0.00 m  max=  37.54 m
+    Fwd speed    : mean=  0.05 m/s  max=  0.07 m/s
+    Roll         : mean=  0.0°  peak=  0.0°
+    Pitch        : mean=  0.0°  peak=  0.1°
+
+  TRANSITION
+    Altitude AGL : mean=  48.22 m  min=  37.55 m  max=  51.08 m
+    Fwd speed    : mean=  1.50 m/s  max=  6.08 m/s
+    Roll         : mean=  0.0°  peak=  0.0°
+    Pitch        : mean=  0.1°  peak=  0.5°
+    Pusher cmd   : mean= 160.0  min=   0.0  max= 320.0
+
+  FWD_FLIGHT
+    Altitude AGL : mean=  49.65 m  min=  49.31 m  max=  51.08 m
+    Fwd speed    : mean= 14.95 m/s  max= 21.15 m/s
+    Roll         : mean=  0.0°  peak=  0.2°
+    Pitch        : mean=  0.3°  peak=  1.2°
+    Pusher cmd   : mean= 125.1  min=   1.0  max= 278.4
+
+[END STATE]
+  t       = 120.0 s
+  pos     = (943.6, 5.9, -49.4) m  (NED x, y, z)
+  alt AGL = 49.38 m
+  vx      = 21.15 m/s
+  att     = roll +0.0°  pitch +1.2°  yaw +0.0°
+  fwd_pid integral = 47.939
+  alt_pid integral = -20.840
+
+[OUTPUT FILES]
+  Log : /home/alexdada555/Documents/ArrowAir/Project Spearhead/python/logs/flight_20260310_223232.log
+  CSV : /home/alexdada555/Documents/ArrowAir/Project Spearhead/python/logs/flight_20260310_223232.csv
+========================================================================
